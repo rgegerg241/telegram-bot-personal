@@ -1,0 +1,42 @@
+{
+  "happy": [
+    "CAACAgIAAxkBAAEMExample1HappySticker001",
+    "CAACAgIAAxkBAAEMExample1HappySticker002",
+    "CAACAgIAAxkBAAEMExample1HappySticker003"
+  ],
+  "sad": [
+    "CAACAgIAAxkBAAEMExample2SadSticker001",
+    "CAACAgIAAxkBAAEMExample2SadSticker002",
+    "CAACAgIAAxkBAAEMExample2SadSticker003"
+  ],
+  "excited": [
+    "CAACAgIAAxkBAAEMExample3ExcitedSticker001",
+    "CAACAgIAAxkBAAEMExample3ExcitedSticker002",
+    "CAACAgIAAxkBAAEMExample3ExcitedSticker003"
+  ],
+  "thinking": [
+    "CAACAgIAAxkBAAEMExample4ThinkingSticker001",
+    "CAACAgIAAxkBAAEMExample4ThinkingSticker002",
+    "CAACAgIAAxkBAAEMExample4ThinkingSticker003"
+  ],
+  "laughing": [
+    "CAACAgIAAxkBAAEMExample5LaughingSticker001",
+    "CAACAgIAAxkBAAEMExample5LaughingSticker002",
+    "CAACAgIAAxkBAAEMExample5LaughingSticker003"
+  ],
+  "confused": [
+    "CAACAgIAAxkBAAEMExample6ConfusedSticker001",
+    "CAACAgIAAxkBAAEMExample6ConfusedSticker002",
+    "CAACAgIAAxkBAAEMExample6ConfusedSticker003"
+  ],
+  "love": [
+    "CAACAgIAAxkBAAEMExample7LoveSticker001",
+    "CAACAgIAAxkBAAEMExample7LoveSticker002",
+    "CAACAgIAAxkBAAEMExample7LoveSticker003"
+  ],
+  "cool": [
+    "CAACAgIAAxkBAAEMExample8CoolSticker001",
+    "CAACAgIAAxkBAAEMExample8CoolSticker002",
+    "CAACAgIAAxkBAAEMExample8CoolSticker003"
+  ]
+}
